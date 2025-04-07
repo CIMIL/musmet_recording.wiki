@@ -1,9 +1,13 @@
 
 # Network setup
 
+0. _Note that all programs work exclusively on Windows._
 1. Connect the Musical isntruments, BCI, and MR headset to the computer.
 2. Connect all coomputers to the a local network.
-3. Make sure all the computers have their firewalls turned off.
+3. Make sure all the computers have their firewalls turned off. When you run each program for the first time, you will be prompted to allow the program access. Allow the programs to communicate on all networks.
+
+    ![Alt text](https://github.com/ns2max/musmet_recording/blob/main/img/firewall1.png)
+
 4. One computer will act as the MASTER - to start and stop the recordings. Assign one of the computers to this role. 
 
 
@@ -53,12 +57,12 @@ You need to clone this repo, which includes all the software for recording.
 
     ![Alt text](https://github.com/ns2max/musmet_recording/blob/main/img/apps.png)
     
-2. Type the IP addresses of each computer on the interface. The first one should be left as *localhost* to start/stop recording on the MASTER.
+2. Type the IP addresses of each computer on the interface. The first one should be left as *localhost* to start/stop recording on the MASTER. You can find the IP address of the computer using the OSC bridge that will be introduced next.
 
 
 3. Once you are ready, and the Audio, OSC, and UNICORN bridges are set up, you may press **Start All** to start the recording.
 
-4. Once recording is complete, press **Stop all** to end.
+4. Once recording is complete, press **Stop All** to end.
 
     ![Alt text](https://github.com/ns2max/musmet_recording/blob/main/img/controller.png)
 
@@ -67,7 +71,7 @@ You need to clone this repo, which includes all the software for recording.
 
 ### What to do in Case the Controller does not start recording on all computers.
 
-This situation can happen due to issues in the network, or if the firewalls block network ports. In case this happens, follow the steps below to start/stop recording.
+This situation can happen due to issues in the network, or if the firewalls block network ports. In case this happens, follow the alternate steps below to start/stop recording.
 
     1. Start the recording on each computer
     2. Ask the musicians to play a single note together, such that the streams may be synchronized later.
@@ -97,7 +101,8 @@ The audio bridge will convert the audio into LSL streams to be saved and synchro
 ## OSC Bridge
 
 The OSC bridge will convert the OSC into LSL streams to be saved and synchronized.
-**There is a bug in the system. Once you Stop the server, you need to close and re-open the OSC Bridge**
+~~**There is a bug in the system. Once you Stop the server, you need to close and re-open the OSC Bridge**~~ 
+*-------- bug is fixed* 
 
 1. Select **3-START_osc-bridge.bat** 
 
